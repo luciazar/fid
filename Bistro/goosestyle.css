@@ -1,0 +1,85 @@
+@charset "UTF-8";
+     body {
+            margin: 0 10%;
+            font: 1.25rem/1.75rem sans-serif;
+            color:floralwhite;
+            background-color:darkslategray;
+            text-align: center;
+        }
+        header {
+            background-color: #faf2e4;
+            text-align: center;
+            padding: 12px;
+            margin-bottom: 36px;
+        }
+        h1 {
+            color:darkslategray;
+            font: bold 2rem sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            margin: 0;
+        }
+        h2 {
+            color: orange;
+            font: bold 1.5rem sans-serif;
+            text-align: center;
+        }
+        h3 {
+            color:floralwhite;
+            font: bold 1.25rem sans-serif;
+        }
+        a {
+            color:floralwhite;
+        }
+         footer {  
+        border-top: 1px solid #97D7F5;
+        text-align: center;
+        margin-top: 2em;
+    } 
+    footer img {
+        width: 40px;
+        height: 40px;
+    } 
+    
+    li {
+        display: inline;
+        margin: 0 15px;
+    }
+    a:hover {
+        color: #97D7F5;
+    }
+    dt {
+  font-weight: bold;
+  color: #E37D1B;
+}
+strong {
+  font-style: italic;
+}
+dt strong {
+  color: #CD582D;
+}
+#info {
+  color: #E37D1B;
+}
+#info p {
+  font-style: italic;
+}
+.price {
+  font-style: italic;
+  color: #CD853F;
+}
+.label {
+  font-variant: small-caps;
+  font-style: normal;
+}
+p.warning, sup {
+  font-size: small;
+  color: #CD582D;
+}
+h1, h2, #info {
+  text-align: center;
+}
+h2 + p {
+  text-align: center;
+  font-style: italic;
+}
